@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Thème minimal mobile-first */
+:root {
+  --bg: #0a0a0a;
+  --fg: #f4f4f5;
+  --muted: #a1a1aa;
+  --brand: #22c55e; /* vert Garant’IA (provisoire) */
+}
+
+html, body, :root { height: 100%; }
+body { background: var(--bg); color: var(--fg); }
